@@ -1,0 +1,60 @@
+{
+  "title": "LinkedIn Customer Support Job Scraper Input Schema",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keywords": {
+      "title": "Search Keywords",
+      "type": "array",
+      "description": "LinkedIn search keywords (e.g. Job Titles or terms).",
+      "editor": "stringList",
+      "default": [
+        "Customer Support Specialist",
+        "Customer Service",
+        "Customer Success Representative",
+        "Customer Support Representative"
+      ]
+    },
+    "locations": {
+      "title": "Locations",
+      "type": "array",
+      "description": "Geographical search areas (e.g. 'Greater Toronto Area, Ontario, Canada', 'New York').",
+      "editor": "stringList",
+      "default": [
+        "Greater Toronto Area, Ontario, Canada"
+      ]
+    },
+    "maxItems": {
+      "title": "Maximum Job Postings",
+      "type": "integer",
+      "description": "Limit the number of job postings to scrape in total.",
+      "editor": "number",
+      "default": 40,
+      "minimum": 1
+    },
+    "postedWithin": {
+      "title": "Date Posted Filter",
+      "type": "string",
+      "description": "Filter jobs by when they were posted.",
+      "editor": "select",
+      "default": "r86400",
+      "enum": [
+        "r86400",
+        "r604800",
+        "r2592000",
+        "all"
+      ],
+      "enumTitles": [
+        "Past 24 Hours",
+        "Past Week",
+        "Past Month",
+        "Anytime"
+      ]
+    }
+  },
+  "required": [
+    "keywords",
+    "locations",
+    "maxItems"
+  ]
+}

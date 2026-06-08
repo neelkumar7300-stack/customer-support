@@ -1,0 +1,8 @@
+{
+  "actorSpecification": 1,
+  "name": "linkedin-customer-support-scraper",
+  "title": "LinkedIn Customer Support Job Scraper",
+  "description": "Scrapes LinkedIn job postings for Customer Support and Customer Service roles.",
+  "version": "1.0",
+  "dockerfile": "./Dockerfile"
+}
